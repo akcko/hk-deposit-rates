@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 22:13",
+  "updated_at": "2026-12-04 01:36",
   "rates": {
     "HKD": [
       {
@@ -360,7 +360,7 @@
       {
         "bank": "富邦銀行",
         "type": "traditional",
-        "bestRate": 2.0,
+        "bestRate": 4.0,
         "bestPeriod": "3-12個月",
         "minDeposit": "RMB 500,000",
         "note": "auto-scraped",
