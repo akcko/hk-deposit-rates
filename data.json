@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 15:02",
+  "updated_at": "2026-12-15 19:55",
   "rates": {
     "HKD": [
       {
@@ -68,7 +68,7 @@
       {
         "bank": "工銀亞洲",
         "type": "traditional",
-        "bestRate": 3.1,
+        "bestRate": 3.215,
         "bestPeriod": "3個月",
         "minDeposit": "HKD 50,000",
         "note": "auto-scraped",
