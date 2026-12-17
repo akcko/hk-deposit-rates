@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:59",
+  "updated_at": "2026-12-17 06:46",
   "rates": {
     "HKD": [
       {
@@ -304,7 +304,7 @@
       {
         "bank": "滙豐銀行",
         "type": "traditional",
-        "bestRate": 3.3,
+        "bestRate": 4.0,
         "bestPeriod": "3個月",
         "minDeposit": "USD 2,000",
         "note": "auto-scraped",
