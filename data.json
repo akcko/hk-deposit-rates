@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:33",
+  "updated_at": "2027-01-01 07:46",
   "rates": {
     "HKD": [
       {
@@ -185,7 +185,7 @@
       {
         "bank": "眾安銀行",
         "type": "virtual",
-        "bestRate": 0.5,
+        "bestRate": 1.0,
         "bestPeriod": "12個月",
         "minDeposit": "HKD 1",
         "note": "auto-scraped",
